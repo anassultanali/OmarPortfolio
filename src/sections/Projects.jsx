@@ -32,10 +32,10 @@ export const Projects = () => {
 
         {/* View All CTA */}
         <div className="text-center animate-fade-in animation-delay-500">
-          <AnimatedBorderButton>
+          {/* <AnimatedBorderButton>
             عرض جميع المشاريع
             <ArrowUpRight className="w-5 h-5" />
-          </AnimatedBorderButton>
+          </AnimatedBorderButton> */}
         </div>
       </div>
     </section>
