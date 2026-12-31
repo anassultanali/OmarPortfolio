@@ -55,7 +55,7 @@ export const Contact = () => {
 
       if (!serviceId || !templateId || !publicKey) {
         throw new Error(
-          "EmailJS configuration is missing. Please check your environment variables."
+          "EmailJS configuration is missing. Please check your environment variables.",
         );
       }
 
@@ -67,7 +67,7 @@ export const Contact = () => {
           email: formData.email,
           message: formData.message,
         },
-        publicKey
+        publicKey,
       );
 
       setSubmitStatus({
@@ -96,121 +96,25 @@ export const Contact = () => {
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-        
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            لنصغ فكرة {" "}
+            لنصغ فكرة{" "}
             <span className=" italic font-normal text-white">
               تصنع الفارق وتأسر العقول.
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            عندك فكرة مشروع؟ يسعدني سماع تفاصيلها. أرسل لي رسالة ولنبتكر معاً أثراً بصرياً لا يُنسى.
+            عندك فكرة مشروع؟ يسعدني سماع تفاصيلها. أرسل لي رسالة ولنبتكر معاً
+            أثراً بصرياً لا يُنسى.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
-          <div className="glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
-            <form className="space-y-6" onSubmit={handleSubmit}>
-              <div>
-                <label
-                  htmlFor="name"
-                  className="block text-sm font-medium mb-2"
-                >
-                  الأسم
-                </label>
-                <input
-                  id="name"
-                  type="text"
-                  required
-                  placeholder="أدخل أسمك ..."
-                  value={formData.name}
-                  onChange={(e) =>
-                    setFormData({ ...formData, name: e.target.value })
-                  }
-                  className="w-full px-4 py-3 bg-surface rounded-xl border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="email"
-                  type="email"
-                  className="block text-sm font-medium mb-2"
-                >
-                  البريد الألكتروني
-                </label>
-                <input
-                  required
-                  placeholder="your@email.com"
-                  value={formData.email}
-                  onChange={(e) =>
-                    setFormData({ ...formData, email: e.target.value })
-                  }
-                  className="w-full px-4 py-3 bg-surface rounded-xl border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="message"
-                  className="block text-sm font-medium mb-2"
-                >
-                  الرسالة 
-                </label>
-                <textarea
-                  rows={5}
-                  required
-                  value={formData.message}
-                  onChange={(e) =>
-                    setFormData({ ...formData, message: e.target.value })
-                  }
-                  placeholder="أكتب طلبك هنا...."
-                  className="w-full px-4 py-3 bg-surface rounded-xl border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none"
-                />
-              </div>
-
-              <Button
-                className="w-full"
-                type="submit"
-                size="lg"
-                disabled={isLoading}
-              >
-                {isLoading ? (
-                  <>جاري الأرسال</>
-                ) : (
-                  <>
-                    أرسال 
-                    <Send className="w-5 h-5" />
-                  </>
-                )}
-              </Button>
-
-              {submitStatus.type && (
-                <div
-                  className={`flex items-center gap-3
-                     p-4 rounded-xl ${
-                       submitStatus.type === "success"
-                         ? "bg-green-500/10 border border-green-500/20 text-green-400"
-                         : "bg-red-500/10 border border-red-500/20 text-red-400"
-                     }`}
-                >
-                  {submitStatus.type === "success" ? (
-                    <CheckCircle className="w-5 h-5 flex-shrink-0" />
-                  ) : (
-                    <AlertCircle className="w-5 h-5 flex-shrink-0" />
-                  )}
-                  <p className="text-sm">{submitStatus.message}</p>
-                </div>
-              )}
-            </form>
-          </div>
+          
 
           {/* Contact Info */}
           <div className="space-y-6 animate-fade-in animation-delay-400">
             <div className="glass rounded-3xl p-8">
-              <h3 className="text-xl font-semibold mb-6">
-                خيارات التواصل
-              </h3>
+              <h3 className="text-xl font-semibold mb-6">خيارات التواصل</h3>
               <div className="space-y-4">
                 {contactInfo.map((item, i) => (
                   <a
@@ -239,7 +143,9 @@ export const Contact = () => {
                 <span className="font-medium">متوفر حاليًا</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                متاح حالياً للفرص الوظيفية والمشاريع المستقلة. سواءً كنت تبحث عن مصمم دائم يطور علامتك التجارية أو استشاري إبداعي لمشروعك القادم، يسعدني التواصل معك!
+                متاح حالياً للفرص الوظيفية والمشاريع المستقلة. سواءً كنت تبحث عن
+                مصمم دائم يطور علامتك التجارية أو استشاري إبداعي لمشروعك القادم،
+                يسعدني التواصل معك!
               </p>
             </div>
           </div>
