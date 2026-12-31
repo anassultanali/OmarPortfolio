@@ -6,21 +6,34 @@ import img3 from '../../public/projects/img (3).webp';
 import img4 from '../../public/projects/img (4).webp';
 import img5 from '../../public/projects/img (5).webp';
 import img6 from '../../public/projects/img (6).webp';
+import img7 from '../../public/projects/img (7).webp';
+import img8 from '../../public/projects/img (8).webp';
+import img9 from '../../public/projects/img (9).webp';
+import img10 from '../../public/projects/img (10).webp';
+import img11 from '../../public/projects/img (11).webp';
+import img12 from '../../public/projects/img (12).webp';
 
 const projectsData = [
-  { id: 1, title: 'هوية بصرية لشركة تقنية', category: 'branding', image: img1 },
-  { id: 2, title: 'واجهة تطبيق تسوق', category: 'ui-ux', image: img2 },
-  { id: 3, title: 'تصميم بوستر إعلاني', category: 'social', image: img3 },
-  { id: 4, title: 'شعار ومطبوعات مطعم', category: 'branding', image: img4 },
-  { id: 5, title: 'تصميم موقع إلكتروني', category: 'ui-ux', image: img5 },
-  { id: 6, title: 'حملة إعلانية للسوشيال ميديا', category: 'social', image: img6 },
+  { id: 1, title: 'هوية بصرية لشركة عقارات', category: 'logos', image: img1 },
+  { id: 2, title: 'شعار مميز لمكتبة', category: 'logos', image: img2 },
+  { id: 3, title: 'تصميم دعوات', category: 'others', image: img3 },
+  { id: 4, title: 'تصميم دعوات', category: 'others', image: img4 },
+  { id: 5, title: 'اعلانات', category: 'ads', image: img5 },
+  { id: 6, title: 'حملة إعلانية للسوشيال ميديا', category: 'ads', image: img6 },
+  { id: 7, title: 'تصميم كروت', category: 'cards', image: img7 },
+  { id: 8, title: 'شعار مميز لشركة بناء', category: 'logos', image: img8 },
+  { id: 9, title: 'شعار لعيادة أسنان', category: 'logos', image: img9 },
+  { id: 10, title: 'تصميم شعارات على قمسان', category: 'othrs', image: img10 },
+  { id: 11, title: 'بوسترات أفلام', category: 'others', image: img11 },
+  { id: 12, title: 'كروت مميزة', category: 'cards', image: img12 },
 ];
 
 const categories = [
   { label: 'الكل', value: 'all' },
-  { label: 'هويات بصرية', value: 'branding' },
-  { label: 'واجهات (UI/UX)', value: 'ui-ux' },
-  { label: 'سوشيال ميديا', value: 'social' },
+  { label: 'تصميم شعارات', value: 'logos' },
+  { label: 'أعلانات', value: 'ads' },
+  { label: 'تصميم كروت', value: 'cards' },
+  { label: 'أخرى', value: 'others' },
 ];
 
 export default function Gallery() {

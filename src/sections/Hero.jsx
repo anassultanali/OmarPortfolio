@@ -14,6 +14,11 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 const skills = ["تصاميم سيئة", "أفكار قديمة ", "ألوان غير متناسقة", "تقليد"];
 
 export const Hero = () => {
+  function handleOpenWhatsApp() {
+  const phone = "+967775793633";
+  const text = encodeURIComponent("مرحباً!");
+  window.open(`https://wa.me/${phone}?text=${text}`, "_blank", "noopener,noreferrer");
+}
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
       {/* Bg */}
@@ -71,7 +76,7 @@ export const Hero = () => {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
+              <Button onClick={handleOpenWhatsApp} size="lg">
                 تواصل معي <ArrowLeft className="w-5 h-5" />
               </Button>
               <AnimatedBorderButton>

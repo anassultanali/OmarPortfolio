@@ -20,8 +20,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "الجوال",
-    value: "777 777 777",
-    href: "tel:+967777777777",
+    value: "775 793 633",
+    href: "tel:+967775793633",
   },
   {
     icon: MapPin,
@@ -108,7 +108,7 @@ export const Contact = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+        <div className="grid lg:grid-cols-1 gap-12 max-w-2xl mx-auto">
           
 
           {/* Contact Info */}

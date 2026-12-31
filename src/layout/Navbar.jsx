@@ -22,6 +22,11 @@ export const Navbar = () => {
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+    function handleOpenWhatsApp() {
+  const phone = "+967775793633";
+  const text = encodeURIComponent("مرحباً!");
+  window.open(`https://wa.me/${phone}?text=${text}`, "_blank", "noopener,noreferrer");
+}
 
   return (
     <header
@@ -54,7 +59,9 @@ export const Navbar = () => {
 
         {/* CTA Button */}
         <div className="hidden md:block">
-          <Button size="sm">تواصل معي</Button>
+          <Button onClick={handleOpenWhatsApp} size="sm">
+            تواصل معي
+          </Button>
         </div>
 
         {/* Mobile Menu Button */}
