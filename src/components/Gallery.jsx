@@ -68,7 +68,7 @@ export default function Gallery() {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
             <div
               key={project.id}
@@ -82,13 +82,10 @@ export default function Gallery() {
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0c] via-[#0a0a0c]/30 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0c] via-[#0a0a0c]/90 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300" />
                 
                 <div className="absolute bottom-0 inset-x-0 p-6 flex flex-col justify-end">
-                  <span className="text-xs font-semibold text-[#20b2a6] mb-1">
-                    {categories.find(c => c.value === project.category)?.label}
-                  </span>
-                  <h3 className="text-xl font-bold text-white group-hover:text-[#20b2a6] transition-colors">
+                  <h3 className="font-bold text-white group-hover:text-[#20b2a6] transition-colors">
                     {project.title}
                   </h3>
                 </div>
