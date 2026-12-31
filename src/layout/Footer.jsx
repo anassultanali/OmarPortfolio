@@ -7,10 +7,10 @@ const socialLinks = [
 ];
 
 const footerLinks = [
-  { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
-  { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
+  { href: "#about", label: "عني" },
+  { href: "#projects", label: "مشاريعي" },
+  { href: "#experience", label: "الخبرة" },
+  { href: "#contact", label: "تواصل معي" },
 ];
 
 export const Footer = () => {
