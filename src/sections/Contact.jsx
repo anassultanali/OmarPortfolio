@@ -20,7 +20,7 @@ const contactInfo = [
   {
     icon: Phone,
     label: "الجوال",
-    value: "775 793 633",
+    value: "633 793 775",
     href: "tel:+967775793633",
   },
   {
@@ -126,7 +126,7 @@ export const Contact = () => {
                       <item.icon className="w-5 h-5 text-primary" />
                     </div>
                     <div>
-                      <div className="text-sm text-muted-foreground">
+                      <div dir="rtl" className="text-sm  text-muted-foreground">
                         {item.label}
                       </div>
                       <div className="font-medium">{item.value}</div>
